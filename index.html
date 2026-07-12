@@ -17,24 +17,45 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Found NZ &mdash; Effective Date: June 28, 2026</p>
+  <p class="subtitle">Found NZ &mdash; Effective Date: July 12, 2026</p>
 
   <h2>1. Introduction</h2>
-  <p>Welcome to Found NZ. Found NZ is a mobile application that helps people discover activities across New Zealand. This Privacy Policy explains how we handle information when you use our app.</p>
+  <p>Welcome to Found NZ. Found NZ is a mobile application that helps people discover activities across New Zealand. This Privacy Policy explains what information the app handles, why, and what happens to it.</p>
+  <p>The short version: Found NZ has no user accounts, shows no ads, and does not track you. The small amount of data the app does handle exists to make the app work, and nothing else.</p>
   <p>By using Found NZ, you agree to the practices described in this policy. If you have questions, you can contact us at the email address listed at the bottom of this document.</p>
 
   <h2>2. Information We Collect</h2>
+
   <h3>2.1 Location Data</h3>
-  <p>Found NZ requests access to your device's location (GPS) solely to calculate approximate drive times from your current location to activities near you. Location data is:</p>
+  <p>Found NZ requests access to your device's location (GPS) solely to calculate drive times from your current location to activities near you. Location data is:</p>
   <ul>
     <li>Used only in the moment to generate drive time estimates</li>
     <li>Never stored on our servers</li>
-    <li>Never shared with third parties beyond what is necessary for drive time calculation (via Google Maps APIs)</li>
+    <li>Shared only with Google Maps services as necessary to calculate road-network drive times (see Section 4)</li>
     <li>Only accessed when you have granted permission through your device settings</li>
   </ul>
+  <p>Recently calculated drive times are cached on your device so they don't need to be recalculated; this cache stays on your device and expires automatically.</p>
 
-  <h3>2.2 App Preferences</h3>
-  <p>Found NZ stores your in-app preferences (such as your selected moods, activity types, transport options, and age groups) locally on your device using iOS secure storage (AsyncStorage). This data:</p>
+  <h3>2.2 Subscription and Purchase Information</h3>
+  <p>Found NZ requires a subscription, which is purchased through, and billed entirely by, Apple. We never see or store your payment card details &mdash; Apple processes all payments.</p>
+  <p>To know whether your subscription is active, the app uses RevenueCat, a subscription management service. RevenueCat processes:</p>
+  <ul>
+    <li>An anonymous, randomly generated identifier for your app installation (not your name, email, or Apple ID)</li>
+    <li>Your purchase history for Found NZ subscriptions (which plan, when it started, whether it is active)</li>
+  </ul>
+  <p>This information is used only to unlock the app for subscribers and restore purchases on new devices. It is not linked to your personal identity and is not used for advertising or tracking.</p>
+
+  <h3>2.3 Feedback You Send Us</h3>
+  <p>If you choose to send feedback or report an issue through the app, we store what you submit in our database so we can review and act on it. A feedback submission contains:</p>
+  <ul>
+    <li>Your message, and the feedback type you selected</li>
+    <li>The activity it relates to, if you reported a specific activity</li>
+    <li>The app version and platform (e.g. iOS), to help us reproduce issues</li>
+  </ul>
+  <p>Feedback is anonymous &mdash; it includes no name, email address, account, or device identifier. Please don't include personal information in the message itself unless you want us to see it (for example, an email address if you'd like a reply).</p>
+
+  <h3>2.4 App Preferences</h3>
+  <p>Found NZ stores your in-app preferences (such as your selected region, moods, activity types, transport options, and age groups) locally on your device. This data:</p>
   <ul>
     <li>Never leaves your device</li>
     <li>Is not transmitted to our servers</li>
@@ -42,31 +63,40 @@
     <li>Can be cleared at any time by deleting the app</li>
   </ul>
 
-  <h3>2.3 Information We Do Not Collect</h3>
+  <h3>2.5 Information We Do Not Collect</h3>
   <p>Found NZ does not collect or store:</p>
   <ul>
     <li>Your name, email address, or any account information (we have no user accounts)</li>
-    <li>Precise or historical location data</li>
+    <li>Your payment card details (Apple processes all payments)</li>
+    <li>Historical records of your location or movements</li>
     <li>Usage analytics or behavioural tracking data</li>
-    <li>Payment information</li>
-    <li>Any data from children under 13</li>
+    <li>Advertising identifiers &mdash; the app contains no advertising</li>
+    <li>Any data knowingly from children under 13</li>
   </ul>
 
   <h2>3. How We Use Information</h2>
-  <p>The limited information accessed by Found NZ is used exclusively to provide app functionality:</p>
+  <p>The limited information handled by Found NZ is used exclusively to provide app functionality:</p>
   <ul>
-    <li>Location access is used to estimate drive times from your current position to activities</li>
+    <li>Location access is used to calculate drive times from your current position to activities</li>
+    <li>Subscription status is used to unlock the app for active subscribers and restore purchases</li>
+    <li>Feedback submissions are used to fix issues and improve the activity catalogue</li>
     <li>On-device preferences are used to personalise activity recommendations in the "For You" feed</li>
   </ul>
-  <p>We do not use your information for advertising, profiling, or any purpose beyond core app functionality.</p>
+  <p>We do not use your information for advertising, profiling, or any purpose beyond core app functionality, and we never sell data to anyone.</p>
 
   <h2>4. Third-Party Services</h2>
-  <p>Found NZ uses Google Maps APIs (Directions API and Geocoding API) to calculate drive time estimates. When drive times are requested, your approximate location may be transmitted to Google as part of this calculation. Google's use of this data is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-  <p>We do not use any other third-party analytics, advertising, or data-sharing services.</p>
+  <p>Found NZ relies on a small number of service providers to function:</p>
+  <ul>
+    <li><strong>Apple</strong> bills and manages all subscriptions. Payments are governed by your agreement with Apple and the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+    <li><strong>RevenueCat</strong> processes anonymised subscription state (see Section 2.2), governed by the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</li>
+    <li><strong>Google Maps services</strong> (including the Routes, Directions, and Geocoding APIs) calculate drive time estimates. When drive times are requested, your location is transmitted to Google as part of the calculation, governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+    <li><strong>Supabase</strong> hosts our database &mdash; the activity catalogue the app displays, and any feedback you submit (see Section 2.3). Governed by the <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>.</li>
+  </ul>
+  <p>We do not use any analytics, advertising, or data-broker services.</p>
 
   <h2>5. Data Storage and Security</h2>
-  <p>Found NZ does not operate servers that store personal data. All preference data is stored locally on your device. Drive time calculations are performed in real time and no location data is retained after the calculation is complete.</p>
-  <p>Your device's built-in security protections (encryption, passcode, Face ID/Touch ID) protect any locally stored preference data.</p>
+  <p>Your preferences and cached drive times are stored locally on your device, protected by your device's built-in security (encryption, passcode, Face ID/Touch ID).</p>
+  <p>The only user-provided data stored on our servers is feedback you choose to submit. Subscription state is held by RevenueCat and Apple under an anonymous identifier. All communication between the app and these services is encrypted in transit using HTTPS.</p>
 
   <h2>6. Children's Privacy</h2>
   <p>Found NZ is not directed at children under the age of 13. We do not knowingly collect any personal information from children. If you believe a child has provided personal information through our app, please contact us so we can address the issue promptly.</p>
@@ -75,7 +105,13 @@
   <h3>7.1 Location Permissions</h3>
   <p>You can withdraw location access at any time through your iPhone's Settings &rarr; Privacy &amp; Security &rarr; Location Services &rarr; Found NZ. The app will continue to function without location access, though drive time estimates will not be available.</p>
 
-  <h3>7.2 Clearing Preferences</h3>
+  <h3>7.2 Subscriptions</h3>
+  <p>You can manage or cancel your subscription at any time in your iPhone's Settings &rarr; your name &rarr; Subscriptions. Cancelling stops future charges; access continues until the end of the period already paid for. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+  <h3>7.3 Feedback</h3>
+  <p>If you would like feedback you submitted to be deleted, email us with the approximate date and content of your submission and we will remove it.</p>
+
+  <h3>7.4 Clearing Preferences</h3>
   <p>Your on-device preferences can be cleared by uninstalling the app. There is no account to delete because we do not create accounts.</p>
 
   <h2>8. Changes to This Policy</h2>
@@ -85,6 +121,7 @@
   <p>If you have any questions or concerns about this Privacy Policy or how Found NZ handles information, please contact us at:</p>
   <p><strong>Found NZ Support</strong><br/>
   Email: <a href="mailto:Lennonncompany@gmail.com">Lennonncompany@gmail.com</a><br/>
+  Support: <a href="./support.html">Found NZ Support page</a><br/>
   App: Found NZ (available on the Apple App Store)</p>
 </body>
 </html>
